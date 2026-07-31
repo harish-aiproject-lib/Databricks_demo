@@ -114,4 +114,4 @@ telco_billing_silver.core.customer_dtl (streaming table)
 ## Contact
 
 **Owner:** harish.subramanian27@gmail.com  
-**Last Updated:** 2026-07-30
+**Last Updated:** 2026-07-31
